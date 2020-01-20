@@ -2,9 +2,9 @@ Anforderungen des Projektes
 
 Priorität 1 - Extrem wichtig:
  - Es gibt ein Hauptmenü zum Starten des Spiels
- - Charakter mit Bewegung in alle Richtungen
- - Gravitation, die den Charakter fallen lässt
- - Kollisionsbehandlung
+ - Charakter mit Bewegung in alle Richtungen (Sprint 1)
+ - Gravitation, die den Charakter fallen lässt (Sprint 1)
+ - Kollisionsbehandlung (Sprint 1)
  - linearer level Aufbau von links nach rechts
  - bewegende Kamera
  - Respawn des Charakters
