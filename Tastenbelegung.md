@@ -1,4 +1,4 @@
-'a': Figur bewegt sich nach links, Animationsänderung
+'a': Figur bewegt sich nach links, Animationsänderung <br>
 'd': Figur bewegt sich nach rechts, Animationsänderung
 'w': Figur springt
 '␣': Figur nutzt Item
