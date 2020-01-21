@@ -5,6 +5,8 @@ Anforderungen:
 -Wand (bzw Block auf dem man oben drauf stehen kann)
 -Ziel
 -Charakter kann sich in dem Level bewegen 
+-Triggerareas für Türen etc
+-Bewegene Platformen
 
 
 Anforderung für das Level später (optional):
