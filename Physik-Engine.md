@@ -6,6 +6,8 @@ Die zentrale Komponente ist die Klasse `HitBox`. Sie stellt eine Rechteck dar, d
 
 # Nutzung
 
+## `HitBox`
+
 Eine `HitBox` wird wie folgt erstellt:
 
 ```
@@ -27,6 +29,16 @@ dabei sind:
 | `isStatic` | `bool`  | statisch?                         |
 | `layer`    | `Layer` | Schicht                           |
 | `vel`      | `Vec2`  | Anfangsgeschwindigkeit (optional) |
+
+## `CollisionManager`
+
+Der `CollisionManager` muss regelmäßig geupdated werden:
+
+```
+CollisionManager().update(dt)
+```
+
+dabei ist `dt` die Zeit, die seit dem letzten `update` vergangen ist (in Sekunden).
 
 # Typen
 
