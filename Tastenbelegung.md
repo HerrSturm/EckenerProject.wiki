@@ -1,5 +1,5 @@
-'a': Figur bewegt sich nach links, Animationsänderung <br>
-'d': Figur bewegt sich nach rechts, Animationsänderung <br>
+'a': Figur bewegt sich nach links <br>
+'d': Figur bewegt sich nach rechts <br>
 'w': Figur springt <br>
 '␣': Figur nutzt Item <br>
 'Esc': Öffnen des Menüs (Spiel wird dabei pausiert)/ Schließen des Menüs (Spiel wird fortgesetzt) <br>
