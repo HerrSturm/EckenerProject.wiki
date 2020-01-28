@@ -3,7 +3,7 @@ Hier die Dokumentation der Methoden und der Konstruktoren der Klassen notieren.
 # Charakter
 
 # Block
-Mit `import blockClass` importieren
+Mit `import blockClass` importieren /n
 `blockClass.block(size, position, color)`
     **size**     = Tupel aus Länge und Höhe (in Blockgröße(24x24) =>Eingabe:(1,1))
     **position** = Tupel aus x-,y-Koordinate (in Blockgröße (24x24) =>Eingabe:(1,1)) 
