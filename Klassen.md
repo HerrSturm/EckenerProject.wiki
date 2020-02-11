@@ -5,8 +5,8 @@ Hier die Dokumentation der Methoden und der Konstruktoren der Klassen notieren.
 # Block
 Mit `from Block import Block` importieren <br />
 dann initiieren mit `Block(size, position, color)` <br />
-    **size**     = Tupel aus Länge und Höhe (in Blockgröße(24x24) =>Eingabe:(1,1)) <br />
-    **position** = Tupel aus x-,y-Koordinate (in Blockgröße (24x24) =>Eingabe:(1,1)) <br /> 
+    **size**     = Vec2 aus Länge und Höhe (in Blockgröße(24x24) =>Eingabe:(1,1)) <br />
+    **position** = Vec2 aus x-,y-Koordinate (in Blockgröße (24x24) =>Eingabe:(1,1)) <br /> 
     **color**    = vorher definierte Farbe in RGB <br />
 Beispiel: <br />
 `brown = (150,80,50)` <br />
