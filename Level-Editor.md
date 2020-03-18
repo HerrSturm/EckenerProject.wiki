@@ -34,3 +34,7 @@ Das Blickfeld zum Start des Editors ist durch eine schwarze Umrahmung gekennzeic
 ![](https://user-images.githubusercontent.com/52500754/76966641-95231700-6926-11ea-9741-aa6976db54de.png)
 
 ![](https://user-images.githubusercontent.com/52500754/76966805-ce5b8700-6926-11ea-9cda-5b67c2f0ecec.png)
+
+![](https://user-images.githubusercontent.com/52500754/76966928-006ce900-6927-11ea-9e58-738a058a99eb.png)
+
+![](https://user-images.githubusercontent.com/52500754/76967267-7a04d700-6927-11ea-9614-7a94ee3dabfe.png)
