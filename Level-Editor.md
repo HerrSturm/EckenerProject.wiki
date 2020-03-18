@@ -9,7 +9,7 @@ Starte den Editor indem du im Projektordner die 'levelEditor.py' ausführst.
 
 **Character Spawn** - automatisch auf dem ersten Block
 
-**Rechtsklick ** - löschen des zuletzt erstellten Objekts
+**Rechtsklick** - löschen des zuletzt erstellten Objekts
 
 **Pfeiltasten**- Bewegung der Kamera
 
