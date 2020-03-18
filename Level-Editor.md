@@ -1,3 +1,4 @@
+![](https://user-images.githubusercontent.com/52500754/77016519-28386d00-6978-11ea-9777-a9c19481ceaf.gif)
 # Level Editor
 ## Yannic Basin
 _Es sind Teils veraltete Bilder vorhanden. Die Funktionen bleiben jedoch gleich._
