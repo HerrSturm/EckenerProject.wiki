@@ -19,7 +19,8 @@ Starte den Editor indem du im Projektordner die 'levelEditor.py' ausführst.
 ### 4. Enemy Range wählen (vor dem Platzieren):
 ![](https://user-images.githubusercontent.com/52500754/76965141-17f6a280-6924-11ea-925e-1171bd2a4b81.png)
 
-### 5. Abspeichern
+### 5. Hintergrundfarbe anpassen und Level Abspeichern
+![](https://user-images.githubusercontent.com/52500754/76984941-cc51f200-693f-11ea-8b7d-1b64a18cdd8e.png)
 Nach der Bearbeitung kann der Code für das Level **aus der Konsole kopiert und in eine leere Datei eingesetzt** werden.
 Optional kann das Modul **Pyperclip** installiert werden. Dann wird der Code nach der Bearbeitung automatisch in deinen Zwischenspeicher kopiert und du kannst ihn sofort in eine leere Level-Datei mit **STRG+V** kopieren.
 Führe '_pip install pyperclip_' für die Installation in der Konsole aus.
