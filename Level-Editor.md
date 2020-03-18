@@ -5,9 +5,12 @@
 Starte den Editor indem du im Projektordner die 'levelEditor.py' ausführst.
 
 ### 2. Bedienung:
-**Linksklick**- Erste Markierung setzen, danach mit zweitem Klick den Block vervollständigen
-**Character Spawn**- automatisch auf dem ersten Block
-**Rechtsklick **- löschen des zuletzt erstellten Objekts
+**Linksklick** - Erste Markierung setzen, danach mit zweitem Klick den Block vervollständigen
+
+**Character Spawn** - automatisch auf dem ersten Block
+
+**Rechtsklick ** - löschen des zuletzt erstellten Objekts
+
 **Pfeiltasten**- Bewegung der Kamera
 
 ### 3. Material wählen:
