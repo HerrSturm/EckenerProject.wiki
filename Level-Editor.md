@@ -13,6 +13,8 @@ Starte den Editor indem du im Projektordner die 'levelEditor.py' ausführst.
 
 **Pfeiltasten** - Bewegung der Kamera
 
+**W, A, S, D** - GUI Bedienung _(beschriftet)_
+
 ### 3. Material wählen:
 ![](https://user-images.githubusercontent.com/52500754/76965013-e7166d80-6923-11ea-8ebd-0a3296217438.png)
 
