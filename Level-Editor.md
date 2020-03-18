@@ -18,7 +18,7 @@ Starte den Editor indem du im Projektordner die 'levelEditor.py' ausführst.
 ### 3. Material wählen:
 ![](https://user-images.githubusercontent.com/52500754/76965013-e7166d80-6923-11ea-8ebd-0a3296217438.png)
 
-### 4. Enemy Range wählen (vor dem Platzieren):
+### 4. Block Range wählen (vor dem Platzieren):
 ![](https://user-images.githubusercontent.com/52500754/76965141-17f6a280-6924-11ea-925e-1171bd2a4b81.png)
 
 ### 5. Hintergrundfarbe anpassen
