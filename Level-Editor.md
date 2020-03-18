@@ -11,7 +11,7 @@ Starte den Editor indem du im Projektordner die 'levelEditor.py' ausführst.
 
 **Rechtsklick** - löschen des zuletzt erstellten Objekts
 
-**Pfeiltasten**- Bewegung der Kamera
+**Pfeiltasten** - Bewegung der Kamera
 
 ### 3. Material wählen:
 ![](https://user-images.githubusercontent.com/52500754/76965013-e7166d80-6923-11ea-8ebd-0a3296217438.png)
