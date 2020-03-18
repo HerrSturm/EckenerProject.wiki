@@ -21,7 +21,7 @@ Starte den Editor indem du im Projektordner die 'levelEditor.py' ausführst.
 
 ### 5. Abspeichern
 Nach der Bearbeitung kann der Code für das Level **aus der Konsole kopiert und in eine leere Datei eingesetzt** werden.
-Optional kann das Modul **Pyperclip **installiert werden. Dann wird der Code nach der Bearbeitung automatisch in deinen Zwischenspeicher kopiert und du kannst ihn sofort in eine leere Level-Datei mit **STRG+V** kopieren.
+Optional kann das Modul **Pyperclip** installiert werden. Dann wird der Code nach der Bearbeitung automatisch in deinen Zwischenspeicher kopiert und du kannst ihn sofort in eine leere Level-Datei mit **STRG+V** kopieren.
 Führe '_pip install pyperclip_' für die Installation in der Konsole aus.
 
 Das Blickfeld zum Start des Editors ist durch eine schwarze Umrahmung gekennzeichnet.
