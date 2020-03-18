@@ -27,14 +27,23 @@ Führe '_pip install pyperclip_' für die Installation in der Konsole aus.
 Das Blickfeld zum Start des Editors ist durch eine schwarze Umrahmung gekennzeichnet.
 
 **6. Beispiel**
+
+Erstes Öffnen...
 ![](https://user-images.githubusercontent.com/52500754/76966248-f4345c00-6925-11ea-8804-6453bc28b2d0.png)
 
+Plattform gesetzt, zu Gras gewechselt und Bereich markiert...
 ![](https://user-images.githubusercontent.com/52500754/76966492-5b521080-6926-11ea-8859-d3baa464e114.png)
 
+Gras gesetzt, Stein Korpus platziert...
 ![](https://user-images.githubusercontent.com/52500754/76966641-95231700-6926-11ea-9741-aa6976db54de.png)
 
+Enemy Range verstellt und Enemy platziert. End-Block gesetzt...
 ![](https://user-images.githubusercontent.com/52500754/76966805-ce5b8700-6926-11ea-9cda-5b67c2f0ecec.png)
 
+Code aus der Konsole kopiert und in eine neue Level-Datei gesetzt...
 ![](https://user-images.githubusercontent.com/52500754/76966928-006ce900-6927-11ea-9e58-738a058a99eb.png)
 
+'tester.py' ausgeführt und Ergebnis getestet...
 ![](https://user-images.githubusercontent.com/52500754/76967267-7a04d700-6927-11ea-9614-7a94ee3dabfe.png)
+
+**Level Fertig**
