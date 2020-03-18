@@ -27,7 +27,7 @@ Führe '_pip install pyperclip_' für die Installation in der Konsole aus.
 Das Blickfeld zum Start des Editors ist durch eine schwarze Umrahmung gekennzeichnet.
 
 ### 6. Beispiel
-_Es sind Teils veraltete Bilder vorhanden. Die Funktionen bleiben die selben._
+_Es sind Teils veraltete Bilder vorhanden. Die Funktionen bleiben jedoch gleich._
 
 Erstes Öffnen...
 ![](https://user-images.githubusercontent.com/52500754/76966248-f4345c00-6925-11ea-8804-6453bc28b2d0.png)
