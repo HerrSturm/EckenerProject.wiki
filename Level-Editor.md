@@ -74,3 +74,5 @@ _19.03.2020 - 14:16_
 
 - Bugg behoben
        ->Blöcke mit Größe (0,0) können nicht mehr erstellt werden
+
+- 'MovingRange' Label korrigiert
