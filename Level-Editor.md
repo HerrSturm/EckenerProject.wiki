@@ -12,7 +12,7 @@ Starte den Editor indem du im Projektordner die 'levelEditor.py' ausführst.
 
 **Character Spawn** - automatisch auf dem ersten Block
 
-**Rechtsklick** - löschen des zuletzt erstellten Objekts
+**Rechtsklick** - löschen des ausgewählten Objekts
 
 **Pfeiltasten** - Bewegung der Kamera
 
@@ -58,6 +58,7 @@ Code aus der Konsole kopiert und in eine neue Level-Datei gesetzt...
 
 ### 8. Updates
 
+_18.03.2020 - 23:32_
 - **Hintergrundfarbe** frei wählbar (_siehe_ 'Hintergrundfarbe anpassen')
 
 - **Tastenbelegung** (_siehe_ 'Bedienung')
@@ -65,6 +66,7 @@ Code aus der Konsole kopiert und in eine neue Level-Datei gesetzt...
 - **'movingBlock'** mit Oberflächen-Selektion
 ![](https://user-images.githubusercontent.com/52500754/77010754-b73e8880-696a-11ea-9243-faa157467223.png)
 
+_19.03.2020 - 14:16_
 - Ausgewählte Blöcke können nun mit Rechtsklick entfernt werden
 
 - Benutzerfreundliche Bedienung
