@@ -64,3 +64,11 @@ Code aus der Konsole kopiert und in eine neue Level-Datei gesetzt...
 
 - **'movingBlock'** mit Oberflächen-Selektion
 ![](https://user-images.githubusercontent.com/52500754/77010754-b73e8880-696a-11ea-9243-faa157467223.png)
+
+- Ausgewählte Blöcke können nun mit Rechtsklick entfernt werden
+
+- Benutzerfreundliche Bedienung
+       -> Der Bereich wird nun nicht mehr in Punkten, sondern in Blöcken markiert.
+
+- Bugg behoben
+       ->Blöcke mit Größe (0,0) können nicht mehr erstellt werden
