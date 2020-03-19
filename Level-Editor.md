@@ -68,7 +68,7 @@ Code aus der Konsole kopiert und in eine neue Level-Datei gesetzt...
 - Ausgewählte Blöcke können nun mit Rechtsklick entfernt werden
 
 - Benutzerfreundliche Bedienung
-       -> Der Bereich wird nun nicht mehr in Punkten, sondern in Blöcken markiert.
+     -> Der Bereich wird nun nicht mehr in Punkten, sondern in Blöcken markiert.
 
 - Bugg behoben
        ->Blöcke mit Größe (0,0) können nicht mehr erstellt werden
